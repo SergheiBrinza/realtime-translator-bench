@@ -11,6 +11,8 @@ a JVM test bench and an Android app on top of one engine layer
 
 <p align="center"><img src="figures/modules.png" width="100%" alt="Modules"></p>
 
+*Source code is kept private and is available on request.*
+
 ## Highlights
 
 - **52 ms** first connect to Gemini on the phone with pre-warming (132 ms without).
